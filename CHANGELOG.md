@@ -6,6 +6,10 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- The minimum Rust version is now 1.101 (was 1.88), for both crates.
+
 ## [1.2.1] - 2026-11-22
 
 ### Fixed

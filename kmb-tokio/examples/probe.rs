@@ -338,7 +338,7 @@ fn show_record(layout: &Layout, columns: &[uni::Column], version: u32, r: &kmb_t
             return;
         }
     };
-    let t = layout.time(bytes).map(time).unwrap_or_default();
+    let t = layout.time(bytes).map_or_default(time);
     let values = layout.decode(bytes).map_or(0, |v| v.len());
     println!("    slot {:6} {t} ({values} fields)", r.slot);
     let Ok(fields) = layout.decode(bytes) else {
