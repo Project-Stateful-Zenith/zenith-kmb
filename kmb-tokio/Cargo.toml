@@ -2,7 +2,7 @@
 name = "kmb-tokio"
 version = "1.2.1"
 edition = "2024"
-rust-version = "1.88"
+rust-version = "1.101"
 description = "Async Tokio client for PQplus and KMB power quality meters, built on the kmb crate"
 license = "Apache-2.0"
 repository = "https://github.com/Project-Stateful-Zenith/zenith-kmb"

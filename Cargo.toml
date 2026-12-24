@@ -2,7 +2,7 @@
 name = "kmb"
 version = "1.2.1"
 edition = "2024"
-rust-version = "1.88"
+rust-version = "1.101"
 description = "The KMB/KMP protocol of PQplus and KMB power quality meters"
 license = "Apache-2.0"
 repository = "https://github.com/Project-Stateful-Zenith/zenith-kmb"
